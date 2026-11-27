@@ -9,6 +9,9 @@
 body{
   background: var(--secondary);
 }
+html {
+  scroll-behavior: smooth;
+}
 ::-webkit-scrollbar { display: none; }
 
 :root {
