@@ -464,7 +464,7 @@ button{
 
 .card:after {
   background: white;
-  background: linear-gradient(20deg, #ffffffce, #000000e3), url("/asset/bg2.jpg");
+  background: linear-gradient(20deg, #ffffffce, #000000e3), url("https://user62389.na.imgto.link/public/20261127/3e2a9128bab3f79a1d5e1c31-bg2.avif");
   background-size: cover;
   background-position: center;
   width: 200%;
